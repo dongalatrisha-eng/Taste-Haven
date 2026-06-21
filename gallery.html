@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Taste Haven</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🍽️ Taste Haven</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero gallery-hero">
+        <div class="hero-content">
+            <h1>Our Gallery</h1>
+            <p>Visual Journey Through Our Culinary Creations</p>
+        </div>
+    </section>
+
+    <!-- Gallery Controls -->
+    <section class="gallery-controls">
+        <div class="controls-container">
+            <h2>Our Food Gallery</h2>
+            <p class="gallery-subtitle">Add your favorite dishes to our showcase</p>
+            <div class="add-item-form">
+                <input type="text" id="foodName" placeholder="Food Name" maxlength="30">
+                <input type="text" id="foodImageUrl" placeholder="Image URL (https://...)" maxlength="200">
+                <input type="text" id="foodDesc" placeholder="Description" maxlength="50">
+                <button class="add-btn" onclick="addFoodItem()">+ Add Food Item</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="gallery-section">
+        <div id="foodGallery" class="gallery-grid">
+            <!-- Food items will be dynamically added here -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Location</h3>
+                <p>MG Road<br>Hyderabad, Telangana<br>India</p>
+            </div>
+            <div class="footer-section">
+                <h3>Hours</h3>
+                <p>Mon-Sun<br>10:00 AM - 11:00 PM<br>Open all days</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Phone: +91 98765 43210<br>Email: contact@tastehaven.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Taste Haven. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
